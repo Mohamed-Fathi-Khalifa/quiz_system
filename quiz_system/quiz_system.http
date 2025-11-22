@@ -1,0 +1,6 @@
+@quiz_system_HostAddress = http://localhost:5115
+
+GET {{quiz_system_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
